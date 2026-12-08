@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kevin Vinhas EI · Développement d’applications web et mobiles</title>
+  <meta name="description" content="Kevin Vinhas, entrepreneur individuel à Saint-Étienne : développement d’applications web et mobiles sur mesure.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231C2533'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' fill='%23F7F9FB' text-anchor='middle'%3EKV%3C/text%3E%3C/svg%3E">
+  <style>
+    :root {
+      --paper: #F7F9FB;
+      --ink: #1C2533;
+      --slate: #5A6474;
+      --rule: #D3D9E1;
+      --accent: #2E5A88;
+      --type: Charter, "Bitstream Charter", "Iowan Old Style", "Sitka Text", Cambria, Georgia, serif;
+      color-scheme: light dark;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #141A24;
+        --ink: #E6EAF0;
+        --slate: #9AA4B2;
+        --rule: #2C3646;
+        --accent: #8DB4DE;
+      }
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--type);
+      font-size: 112.5%;
+      line-height: 1.6;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+    }
+
+    main {
+      max-width: 38rem;
+      margin: 0 auto;
+      padding: clamp(3rem, 12vh, 8rem) 1.5rem 4rem;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2.6rem, 9vw, 4.25rem);
+      font-weight: 700;
+      line-height: 1;
+      letter-spacing: -0.02em;
+    }
+
+    .activity {
+      margin: 1.25rem 0 0;
+      font-size: 1.25rem;
+      line-height: 1.45;
+    }
+
+    .place {
+      margin: 0.25rem 0 0;
+      color: var(--slate);
+    }
+
+    h2 {
+      margin: 0 0 0.75rem;
+      font-size: 1.15rem;
+      font-weight: 700;
+    }
+
+    .contact {
+      margin-top: 3rem;
+    }
+
+    .contact ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 0.2em;
+    }
+
+    a:hover {
+      text-decoration-thickness: 2px;
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+      border-radius: 2px;
+    }
+
+    .legal {
+      margin-top: 4rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--rule);
+      font-size: 0.9rem;
+    }
+
+    .legal dl {
+      display: grid;
+      grid-template-columns: 11rem 1fr;
+      gap: 0.6rem 1.5rem;
+      margin: 0;
+    }
+
+    .legal dt {
+      color: var(--slate);
+    }
+
+    .legal dd {
+      margin: 0;
+    }
+
+    footer {
+      margin-top: 3rem;
+      color: var(--slate);
+      font-size: 0.85rem;
+    }
+
+    @media (max-width: 34rem) {
+      .legal dl {
+        grid-template-columns: 1fr;
+        gap: 0;
+      }
+
+      .legal dd {
+        margin-bottom: 0.9rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Kevin Vinhas</h1>
+      <p class="activity">Développement d’applications web et mobiles sur mesure.</p>
+      <p class="place">Entrepreneur individuel à Saint-Étienne</p>
+    </header>
+
+    <section class="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact</h2>
+      <ul>
+        <li><a href="mailto:kevin@vinhas.fr">kevin@vinhas.fr</a></li>
+        <li><a href="tel:+33652426547">+33 6 52 42 65 47</a></li>
+      </ul>
+    </section>
+
+    <section class="legal" aria-labelledby="legal-title">
+      <h2 id="legal-title">Mentions légales</h2>
+      <dl>
+        <dt>Éditeur</dt>
+        <dd>Kevin Vinhas EI, entrepreneur individuel</dd>
+
+        <dt>Adresse</dt>
+        <dd>7 rue Ampère, 42000 Saint-Étienne, France</dd>
+
+        <dt>SIREN</dt>
+        <dd>841 423 015</dd>
+
+        <dt>SIRET</dt>
+        <dd>841 423 015 00012</dd>
+
+        <dt>Immatriculation</dt>
+        <dd>Registre national des entreprises (RNE)</dd>
+
+        <dt>Contact</dt>
+        <dd><a href="mailto:kevin@vinhas.fr">kevin@vinhas.fr</a>, <a href="tel:+33652426547">+33 6 52 42 65 47</a></dd>
+
+        <dt>Directeur de la publication</dt>
+        <dd>Kevin Vinhas</dd>
+
+        <dt>Hébergeur</dt>
+        <dd>GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis, +1 877 448 4820</dd>
+
+        <dt>Données personnelles</dt>
+        <dd>Ce site ne collecte aucune donnée personnelle, ne dépose aucun cookie et ne charge aucun service tiers.</dd>
+      </dl>
+    </section>
+
+    <footer>
+      <p>© 2026 Kevin Vinhas EI</p>
+    </footer>
+  </main>
+</body>
+</html>
